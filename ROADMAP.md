@@ -11,8 +11,10 @@ A casca desta parte é descartável. Fontes, núcleo e downloads são definitivo
 | Etapa | Planejar o bloco | Resultado esperado ao concluir o bloco |
 | --- | --- | --- |
 | [ ] A0 | Viabilidade, arquitetura e casca simples | mpv provado dentro do Tauri com controles próprios por cima do vídeo, e um capítulo e um vídeo do disco abrindo em uma casca básica. Beleza não importa |
-| [ ] B0 | Sistema de fontes, o bloco mais importante | Três fontes de referência (pasta local, uma de vídeo e uma de quadrinhos) passam nos mesmos testes de conformidade, e uma fonte quebrada de propósito não afeta o app |
+| [ ] B0 | Sistema de fontes, o bloco mais importante | Pasta local, addons do Stremio com link direto e com torrent, e uma origem de mangá pelo Suwayomi passam nos mesmos testes de conformidade, e uma fonte quebrada de propósito não afeta o app. Se o Suwayomi reprovar no estudo, o interpretador próprio das extensões do Mihon é planejado à parte |
 | [ ] C0 | Downloads offline | Um lote agendado sobrevive a queda de conexão e reinício, e abre com a internet desligada |
+
+**Bloco A.** O [plano](docs/plans/a0.md) está aprovado por Rennan. Nenhuma etapa foi implementada: A1 prova do mpv, A2 fundação do código, A3 capítulo do disco, A4 player como módulo, A5 casca básica e fechamento.
 
 ## Parte 2 · App refinado
 
