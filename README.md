@@ -33,7 +33,7 @@ O nome vem do japonês *tsundoku* (積ん読): o hábito de juntar livros e deix
 | Construção em duas partes | Primeiro uma casca grosseira e as fontes com rigor. Depois a casca é refeita do zero, e fontes, núcleo e downloads permanecem |
 | Repositório público, sem releases | Quem quiser usar compila o próprio |
 
-**Em aberto, para A0:** sistemas operacionais suportados, formato e isolamento das fontes, metas de desempenho e licença do repositório. A viabilidade do mpv dentro do Tauri, com controles próprios por cima do vídeo, precisa ser provada no bloco A.
+**Propostas da A0, aguardando Rennan:** sistemas suportados, formato e isolamento das fontes e licença do repositório. As recomendações, as metas de desempenho iniciais e a prova do mpv dentro do Tauri estão no [plano do bloco A](docs/plans/a0.md). A viabilidade do mpv com controles próprios por cima ainda não foi provada: é a etapa A1.
 
 ## Limites
 

@@ -14,6 +14,8 @@ A casca desta parte é descartável. Fontes, núcleo e downloads são definitivo
 | [ ] B0 | Sistema de fontes, o bloco mais importante | Três fontes de referência (pasta local, uma de vídeo e uma de quadrinhos) passam nos mesmos testes de conformidade, e uma fonte quebrada de propósito não afeta o app |
 | [ ] C0 | Downloads offline | Um lote agendado sobrevive a queda de conexão e reinício, e abre com a internet desligada |
 
+**Bloco A.** O [plano](docs/plans/a0.md) está escrito e aguarda as decisões de Rennan. Nenhuma etapa foi implementada: A1 prova do mpv, A2 fundação do código, A3 capítulo do disco, A4 player como módulo, A5 casca básica e fechamento.
+
 ## Parte 2 · App refinado
 
 | Etapa | Planejar o bloco | Resultado esperado ao concluir o bloco |
