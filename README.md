@@ -17,7 +17,7 @@ O nome vem do japonês *tsundoku* (積ん読): o hábito de juntar livros e deix
 | Componente | Papel |
 | --- | --- |
 | Núcleo | Banco local com biblioteca, progresso, histórico e configurações |
-| Fontes | Plugins com um contrato único: buscar, listar capítulos ou episódios, entregar páginas ou vídeo |
+| Fontes | Um contrato único: buscar, listar capítulos ou episódios, entregar páginas ou vídeo. Adaptadores ligam a ele os formatos que já existem |
 | Downloads | Fila que pega das fontes, salva no disco e avisa a biblioteca |
 | Player | Baseado em mpv |
 | Leitor | Página única, página dupla e rolagem vertical para webtoon |
@@ -26,14 +26,14 @@ O nome vem do japonês *tsundoku* (積ん読): o hábito de juntar livros e deix
 
 | Decisão | Motivo |
 | --- | --- |
-| Fontes por plugin | O app fica aberto a qualquer fonte sem embutir nenhuma |
+| Aproveitar os formatos de fonte que já existem | Nesta ordem: pasta local, addons do Stremio com link direto, addons com torrent e, para mangá, estudo da conexão com o Suwayomi. Se ele não servir, um interpretador próprio das extensões do Mihon. O app não embute nem sugere nenhuma fonte |
 | mpv como motor de vídeo | Toca MKV, MP4, WebM, AVI e streams como HLS, com legendas |
 | Tauri, com Rust por baixo e TypeScript na tela | Rust cuida de fontes, downloads, banco e controle do mpv. A tela aproveita os protótipos HTML aprovados. Já há experiência com essa stack em outro projeto |
 | Interface web só se for fluida | Desempenho é requisito. Slint e Iced foram considerados, mas encaixar o mpv com controles por cima daria mais trabalho |
 | Construção em duas partes | Primeiro uma casca grosseira e as fontes com rigor. Depois a casca é refeita do zero, e fontes, núcleo e downloads permanecem |
 | Repositório público, sem releases | Quem quiser usar compila o próprio |
 
-**Propostas da A0, aguardando Rennan:** sistemas suportados, formato e isolamento das fontes e licença do repositório. As recomendações, as metas de desempenho iniciais e a prova do mpv dentro do Tauri estão no [plano do bloco A](docs/plans/a0.md). A viabilidade do mpv com controles próprios por cima ainda não foi provada: é a etapa A1.
+**Propostas da A0, aguardando Rennan:** sistemas suportados, licença do repositório e estrutura do projeto. As recomendações, as metas de desempenho iniciais e a prova do mpv dentro do Tauri estão no [plano do bloco A](docs/plans/a0.md). A viabilidade do mpv com controles próprios por cima ainda não foi provada: é a etapa A1.
 
 ## Limites
 
