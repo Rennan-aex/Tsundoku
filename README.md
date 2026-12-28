@@ -31,9 +31,12 @@ O nome vem do japonês *tsundoku* (積ん読): o hábito de juntar livros e deix
 | Tauri, com Rust por baixo e TypeScript na tela | Rust cuida de fontes, downloads, banco e controle do mpv. A tela aproveita os protótipos HTML aprovados. Já há experiência com essa stack em outro projeto |
 | Interface web só se for fluida | Desempenho é requisito. Slint e Iced foram considerados, mas encaixar o mpv com controles por cima daria mais trabalho |
 | Construção em duas partes | Primeiro uma casca grosseira e as fontes com rigor. Depois a casca é refeita do zero, e fontes, núcleo e downloads permanecem |
+| Windows 11 x64 como único sistema suportado de início | É onde dá para testar. Linux pode ser avaliado depois |
+| Licença GPL-3.0-or-later | Quem distribuir uma versão modificada precisa abrir o código. O arquivo de licença entra em A2 |
+| Núcleo, player, fontes e downloads em módulos separados da casca | A casca pode ser refeita sem mexer neles |
 | Repositório público, sem releases | Quem quiser usar compila o próprio |
 
-**Propostas da A0, aguardando Rennan:** sistemas suportados, licença do repositório e estrutura do projeto. As recomendações, as metas de desempenho iniciais e a prova do mpv dentro do Tauri estão no [plano do bloco A](docs/plans/a0.md). A viabilidade do mpv com controles próprios por cima ainda não foi provada: é a etapa A1.
+As metas de desempenho iniciais e a prova do mpv dentro do Tauri estão no [plano do bloco A](docs/plans/a0.md). A viabilidade do mpv com controles próprios por cima ainda não foi provada: é a etapa A1.
 
 ## Limites
 
